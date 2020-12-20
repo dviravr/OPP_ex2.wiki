@@ -5,7 +5,7 @@ This part includes two main algorithms.
 . find the short path between two node.
 
 
-###1. Short Path 
+### 1. Short Path 
 To calculate the fastest way between vertices need to scan a deep scan of the graph, we do this using a private method called `scan(directed_weighted_graph g, int src, int dest)`
 
 *the scan base on BFS algorithem.*
@@ -22,7 +22,7 @@ the method save the prev node of each node in HashMap we will use it in the meth
  
 ### 2. isConnected
 
-To check if the graph is strongly linked or not we implemented a method called 'isconnect'
+To check if the graph is strongly linked or not we implemented a method called `isconnect`
 
 Before starting we give the setting - '*strong connectivity' it means - that you can reach from any vertex to any vertex.*
      
